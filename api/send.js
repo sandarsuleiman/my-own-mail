@@ -12,8 +12,8 @@ export default async function handler(req, res) {
 
   const transporter = nodemailer.createTransporter({
     host: "smtp.gmail.com",
-    port: 587,
-    secure: false,
+    port: 465,
+    secure: true,
     auth: {
       user: "mehtabalii67890@gmail.com",
       pass: "ukjg ysyu ping bpvx"   // ← yahan apna 16-digit app password daal dena
